@@ -6,11 +6,10 @@ https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt
 https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray
-https://raw.githubusercontent.com/learnLi/free-nodes/output/list.meta.cn.yml
 https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
 https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/All_Configs_base64_Sub.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt
-https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261213.txt
+https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261214.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
 https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
 https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/@TFMTProto
@@ -19,6 +18,13 @@ https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions
 https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt
 https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/base64
 https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/mixed/vless.b64
-https://node.nodefree.me/2026/12/20261213.txt
+https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt
+https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt
+https://raw.githubusercontent.com/huiwin/NodeCollection/main/output/merged/latest.v2ray.txt
+https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt
 https://leidahub.top/v2ray.txt
 https://radarhub.top/v2ray.txt
+https://nodesub.freenodesub.com/2026/12/freenodesub-20261214.txt
+https://nodesub.clashstair.com/2026/12/clashstair-20261214.txt
+https://nodesub.shareclash.com/2026/12/shareclash-20261214.txt
+https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261214.txt
